@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Kavin
 
-<!--
-**kaviinrovers/kaviinrovers** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build web and Python projects, exploring practical uses of AI.
 
-Here are some ideas to get you started:
+## Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[RelxPrep AI](https://github.com/kaviinrovers/relxprep-ai) — An exam preparation platform built with React, Express, Supabase and Gemini.
+
+[AI Lead Generation Platform](https://github.com/kaviinrovers/AI-Lead-Generation-Platform) — An AI-powered lead generation and scoring project.
+
+[Banking System](https://github.com/kaviinrovers/banking-system-python) — A Python banking system mini project.
+
+## Technologies
+
+JavaScript · React · Node.js · Express · Python · Supabase
